@@ -1,0 +1,70 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Part 1: Button with CSS transition */
+#hoverBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Smooth effect */
+}
+
+#hoverBtn:hover {
+  background: #0055aa;
+  transform: scale(1.1); /* Slight grow */
+}
+
+/* Part 2 + 3: Animated Box */
+.box {
+  width: 150px;
+  height: 150px;
+  background: coral;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: transform 0.5s ease;
+}
+
+/* CSS keyframes for animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Class added by JS */
+.animate {
+  animation: spin 2s linear infinite;
+}
+
+/* Form styling */
+form {
+  margin-top: 30px;
+  display: inline-block;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+form input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 200px;
+}
+
+#formMessage {
+  margin-top: 10px;
+  font-weight: bold;
+}
